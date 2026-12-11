@@ -14,7 +14,7 @@
   1. Depoyu bilgisayarınıza indirin veya klonlayın.
   2. Terminal veya komut istemcisinde proje ana dizinine gelip aşağıdaki komutu çalıştırın:
      ```bash
-     python src/full_adder.py
+     python src/proje.py
      ```
   3. Ekrana gelen yönergeye göre 4 haneli iki adet ikilik (`0` ve `1` tabanlı) sayı girin.
 
